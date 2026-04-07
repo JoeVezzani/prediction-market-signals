@@ -1,0 +1,12 @@
+{
+  "name": "prediction-market-signals",
+  "version": "1.0.0",
+  "description": "Use social sentiment to generate prediction market signals with LunarCrush API",
+  "scripts": {
+    "scan": "node index.js",
+    "alert": "node alert.js"
+  },
+  "keywords": ["prediction-markets", "sentiment", "social-data", "lunarcrush", "api", "trading"],
+  "author": "Joe Vezzani",
+  "license": "MIT"
+}
